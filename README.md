@@ -46,6 +46,10 @@ I'm an **Agentic AI/ML Engineer** with around 2 years of experience. I experimen
 ![Natural Language Processing](https://img.shields.io/badge/Natural_Language_Processing-7E22CE?style=flat&logoColor=white)
 ![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-4F46E5?style=flat&logoColor=white)
 ![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-4338CA?style=flat&logoColor=white)
+![Large Language Models](https://img.shields.io/badge/Large_Language_Models-7C3AED?style=flat&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF&logo=meta?style=flat&logoColor=white)
+![FastEmbed](https://img.shields.io/badge/FastEmbed-DC244C?style=flat&logoColor=white)
+![LLM APIs (Claude, Gemini, Groq)](https://img.shields.io/badge/LLM_APIs_%28Claude%2C_Gemini%2C_Groq%29-D97706?style=flat&logoColor=white)
 
 **Backend & Frontend**
 
@@ -74,6 +78,17 @@ I'm an **Agentic AI/ML Engineer** with around 2 years of experience. I experimen
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![ETL & Data Pipelines](https://img.shields.io/badge/ETL_%26_Data_Pipelines-075985?style=flat&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0284C7?style=flat&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-0369A1?style=flat&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat&logoColor=white)
+![Causal Inference](https://img.shields.io/badge/Causal_Inference-0E7490?style=flat&logoColor=white)
+![Experiment Design](https://img.shields.io/badge/Experiment_Design-155E75?style=flat&logoColor=white)
+![Hypothesis Testing](https://img.shields.io/badge/Hypothesis_Testing-164E63?style=flat&logoColor=white)
+![Uplift Modeling](https://img.shields.io/badge/Uplift_Modeling-0F766E?style=flat&logoColor=white)
+![Cohort and RFM Analysis](https://img.shields.io/badge/Cohort_and_RFM_Analysis-115E59?style=flat&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-B59F00&logo=duckdb?style=flat&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00&logo=sqlalchemy?style=flat&logoColor=white)
 
 **Visualization**
 
